@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <title>asteroid AAG-823 || web-synthesizers</title>
+    <meta
+      name="claude:search"
+      content="Пиксельный веб-синтезатор в виде пульта космического корабля. Два голоса с эффектами, джойстик, клавиши и экран с космосом, который меняется вслед за звуком."
+    />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Tiny5&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <main>
+      <button
+        class="tab face"
+        style="left: 8.09%; top: 1.07%; width: 9.7%; height: 3.43%"
+        id="ambient"
+        aria-label="Звук космоса"
+        aria-pressed="false"
+      >
+        ദ്ദി(˵•ᴗ-˵)✧
+      </button>
+      <button
+        class="tab"
+        style="left: 18.38%; top: 1.07%; width: 2.64%; height: 3.71%"
+        id="save"
+        aria-label="Записать и скачать звук"
+        title="Записать и скачать звук"
+      >
+        ⤓
+      </button>
+      <div
+        class="lamps"
+        style="left: 29.23%; top: 2.14%; width: 29.36%; height: 1.29%"
+        id="lamps"
+      ></div>
+      <button
+        class="tab"
+        style="left: 59.57%; top: 0.86%; width: 4.17%; height: 3.43%"
+        id="play"
+      >
+        PLAY
+      </button>
+      <button
+        class="tab"
+        style="left: 64.47%; top: 0.86%; width: 4.17%; height: 3.43%"
+        id="stop"
+      >
+        STOP
+      </button>
+      <button
+        class="tab"
+        style="left: 74.77%; top: 0.86%; width: 5.74%; height: 3.43%"
+        id="boom"
+      >
+        BOOM
+      </button>
+      <button
+        class="tab"
+        style="left: 81.49%; top: 0.86%; width: 10.64%; height: 3.43%"
+        id="sms"
+      >
+        SMS FOR YOU
+      </button>
+      <button
+        class="pin"
+        style="left: 1.28%; top: 7.14%; width: 5.32%; height: 7.5%"
+        id="map"
+        aria-label="Карта галактики"
+        aria-pressed="false"
+      ></button>
+      <div
+        class="frame"
+        style="left: 0.34%; top: 19.29%; width: 5.79%; height: 10.14%"
+      >
+        <div id="stick" tabindex="0" aria-label="Джойстик: фильтр и эхо">
+          <i></i>
+        </div>
+      </div>
+      <div
+        class="frame screenframe"
+        style="left: 6.04%; top: 4.79%; width: 65.4%; height: 60.71%"
+      ></div>
+      <canvas
+        class="screen"
+        style="left: 8.72%; top: 6.43%; width: 60.38%; height: 50%"
+        id="space"
+        width="240"
+        height="135"
+        aria-label="Пиксельная планета"
+      ></canvas>
+      <div
+        class="row"
+        style="left: 7.02%; top: 57.71%; width: 63.4%; height: 6.71%"
+        id="pads"
+      ></div>
+      <div
+        class="frame"
+        style="left: 6.04%; top: 66.43%; width: 65.4%; height: 33.21%"
+      ></div>
+      <div
+        class="title"
+        style="left: 6.81%; top: 67.14%; width: 31.49%; height: 2.57%"
+      >
+        ЛЕВЫЙ ГОЛОС
+      </div>
+      <div
+        class="page"
+        style="left: 6.81%; top: 70.14%; width: 31.49%; height: 28.71%"
+        id="v1"
+      ></div>
+      <div
+        class="title"
+        style="left: 39.36%; top: 67.14%; width: 31.49%; height: 2.57%"
+      >
+        ПРАВЫЙ ГОЛОС
+      </div>
+      <div
+        class="page"
+        style="left: 39.36%; top: 70.14%; width: 31.49%; height: 28.71%"
+        id="v2"
+      ></div>
+      <div
+        class="frame side"
+        style="left: 72.47%; top: 5%; width: 26.77%; height: 16.79%"
+      ></div>
+      <canvas
+        class="screen"
+        style="left: 73.4%; top: 6.29%; width: 8.09%; height: 14.29%"
+        id="radar"
+        width="80"
+        height="60"
+      ></canvas>
+      <canvas
+        class="screen"
+        style="left: 82.04%; top: 6.29%; width: 7.66%; height: 14.29%"
+        id="spectrum"
+        width="80"
+        height="60"
+      ></canvas>
+      <canvas
+        class="screen"
+        style="left: 90.26%; top: 6.29%; width: 8.09%; height: 14.29%"
+        id="scope"
+        width="80"
+        height="60"
+      ></canvas>
+      <div
+        class="frame"
+        style="left: 72.47%; top: 22.79%; width: 26.77%; height: 44.64%"
+      ></div>
+      <div
+        class="icons"
+        style="left: 73.32%; top: 24.14%; width: 25.11%; height: 42%"
+        id="keys"
+      ></div>
+      <label
+        class="vol frame"
+        style="left: 72.47%; top: 68.93%; width: 2.13%; height: 30.71%"
+        >♪Л<input
+          type="range"
+          id="volL"
+          aria-label="Громкость Л"
+          min="-36"
+          max="0"
+          value="-10"
+      /></label>
+      <label
+        class="vol frame"
+        style="left: 75.11%; top: 68.93%; width: 2.13%; height: 30.71%"
+        >♪П<input
+          type="range"
+          id="volR"
+          aria-label="Громкость П"
+          min="-36"
+          max="0"
+          value="-10"
+      /></label>
+      <div
+        class="frame"
+        style="left: 77.96%; top: 68.57%; width: 21.28%; height: 31.07%"
+      ></div>
+      <div
+        class="pro"
+        style="left: 78.72%; top: 69.86%; width: 19.74%; height: 28.57%"
+        id="pro"
+      ></div>
+      <canvas id="orb" hidden></canvas>
+    </main>
+    <div id="toasts" aria-live="polite"></div>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/tone/14.8.49/Tone.js"></script>
+    <script src="js/audio.js"></script>
+    <script src="js/sky.js"></script>
+    <script src="js/space.js"></script>
+    <script src="js/layers.js"></script>
+    <script src="js/ui.js"></script>
+    <script src="js/boom.js"></script>
+  </body>
+</html>
